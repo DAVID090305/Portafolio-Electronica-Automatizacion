@@ -1,8 +1,5 @@
 # Portafolio de Electrónica, Control y Automatización — Klever David Perero Navarrete
 
-Estudiante de **8vo semestre de Ingeniería en Mecatrónica (ESPOL)** y Ayudante de Cátedra en FIMCP.  
-Enfocado en diseño de tableros y esquemas eléctricos industriales, automatización con PLC, diseño de circuitos impresos (PCB) y desarrollo de sistemas embebidos e IoT.
-
 ---
 
 ## ⚡ Planos Eléctricos y Lógica Cableada
